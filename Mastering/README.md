@@ -2,6 +2,20 @@
 
 Status as of 2026-12-30. Nothing has been verified as applied yet.
 
+## Ongoing project (updated 2026-12-31)
+
+The owner is finishing this by hand in Cubase. Drums and bass still need to be completed on the other songs.
+
+Next steps:
+
+- [ ] Save FX chain presets and EQ presets from Swamp Metal 2 for the drum and bass channels.
+- [ ] Load them in `Sabbra Cadabra SM2.cpr` and save.
+- [ ] Load them in `Mike Oldfield SM2.cpr` and save.
+- [ ] Set up separate EZdrummer 3 instances for kick and snare (presets do not carry these).
+- [ ] Check EZdrummer outputs, sends and master (Stereo Out) by hand.
+
+Do not use Track Presets, since they can change volume and panning.
+
 ## Goal
 
 Give these project copies the same default mix settings as `Swamp Metal 2.cpr` on drums, guitars, bass, vocals and master:
